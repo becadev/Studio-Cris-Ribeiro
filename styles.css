@@ -1,0 +1,113 @@
+/* Identidade visual Cris Ribeiro Estética Avançada */
+:root{
+  --marfim:#F8F7F5;--areia:#DFDCD5;--rosado:#ECDED2;--taupe:#B4A69B;--bronze:#755E4B;--cacau:#4A2A22;
+  --titulo:"Cormorant Garamond",Georgia,serif;--texto:Montserrat,"Helvetica Neue",Arial,sans-serif;
+  --lado:max(20px,5vw);--faixa:clamp(64px,8vw,112px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color-scheme:light;background:var(--marfim);color:var(--cacau);font:16px/1.6 var(--texto);overflow-x:clip}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-family:var(--titulo);font-weight:500;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,76px)}
+h2{font-size:clamp(38px,4.4vw,56px)}
+h3{font-size:30px;font-weight:600}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+.caixa{max-width:1240px;margin-inline:auto}
+section,footer{padding:var(--faixa) var(--lado)}
+.pular{position:absolute;left:-999px}
+.pular:focus{left:16px;top:16px;z-index:9;background:#fff;padding:12px}
+
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid var(--cacau);border-radius:99px;background:var(--cacau);color:var(--marfim);font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.botao:hover{background:#5d392f}
+.contorno{background:transparent;color:var(--cacau)}
+.contorno:hover{background:var(--cacau);color:var(--marfim)}
+.pequeno{min-height:48px;padding:0 24px}
+[hidden]{display:none!important}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:5;background:var(--marfim);padding:0 var(--lado);border-bottom:1px solid var(--areia)}
+.topo .caixa{display:flex;align-items:center;justify-content:space-between;min-height:76px}
+.marca img{width:212px}
+.topo nav{display:flex;align-items:center;gap:32px}
+.topo nav a:not(.botao){display:flex;align-items:center;min-height:48px;font-weight:500;text-decoration:none}
+.topo nav a:not(.botao):hover{text-decoration:underline;text-underline-offset:6px}
+.menu-botao{display:none;min-height:48px;padding:0 20px;border:1px solid var(--cacau);border-radius:99px;background:none;color:inherit;font:600 16px var(--texto);cursor:pointer}
+
+/* Abertura */
+.abertura{position:relative;overflow:hidden;background:var(--areia);padding-block:0}
+.abertura .caixa{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:24px;min-height:min(680px,calc(100svh - 77px))}
+.abertura-texto{align-self:center;padding-block:56px}
+.abertura p{margin-top:24px;max-width:32em;font-size:18px}
+.abertura .retrato{width:100%;max-width:620px;justify-self:end}
+.marca-dagua{position:absolute;right:-6%;top:-16%;width:min(76vw,1050px);max-width:none;opacity:.3}
+
+/* Serviços */
+.cabeca{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.cabeca p{margin-top:12px;color:var(--bronze)}
+.filtro{display:flex;padding:4px;border-radius:99px;background:var(--rosado)}
+.filtro button{min-height:48px;padding:0 24px;border:0;border-radius:99px;background:none;color:inherit;font:600 16px var(--texto);cursor:pointer}
+.filtro [aria-pressed=true]{background:var(--cacau);color:var(--marfim)}
+#lista-servicos{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,6vw,88px);border-bottom:1px solid var(--taupe)}
+#lista-servicos li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-content:start;padding:28px 0;border-top:1px solid var(--taupe)}
+#lista-servicos p{grid-column:1/-1;max-width:34em}
+#lista-servicos span{align-self:center;padding:4px 14px;border-radius:99px;background:var(--rosado);font-size:14px;font-weight:500}
+
+/* Especialidades */
+.especialidades{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);padding:0;background:var(--rosado)}
+.pedra{width:100%;height:100%;max-height:820px;object-fit:cover}
+.especialidades-texto{align-self:center;max-width:800px;padding:var(--faixa) var(--lado) var(--faixa) clamp(28px,6vw,96px)}
+.especialidades h2{margin-bottom:32px}
+.especialidades article{padding:24px 0;border-top:1px solid var(--bronze)}
+.especialidades article:last-child{border-bottom:1px solid var(--bronze)}
+.especialidades article p{margin-top:8px;max-width:36em}
+
+/* Sobre */
+.sobre{background:var(--cacau);color:var(--marfim);padding-bottom:0}
+.sobre .caixa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:end}
+.sobre .caixa>div{align-self:center;padding-bottom:var(--faixa)}
+.destaque{margin:24px 0 20px;font:500 clamp(24px,2.3vw,30px)/1.3 var(--titulo)}
+.formacao{margin-bottom:32px}
+.sobre dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #8C745F}
+dt{font-weight:600}
+
+/* Local */
+.local .caixa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.local dl{margin-top:32px;border-bottom:1px solid var(--taupe)}
+.local dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--taupe)}
+.local .falta{color:var(--bronze)}
+.local svg{width:100%;border-radius:12px}
+figcaption{margin-top:12px;color:var(--bronze);font-size:14px}
+
+footer{background:var(--cacau);color:var(--marfim);padding-block:48px}
+footer .caixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+footer img{width:220px}
+footer a{display:inline-flex;align-items:center;min-height:48px;text-underline-offset:5px}
+.sobre :focus-visible,footer :focus-visible{outline-color:var(--rosado)}
+
+@media(max-width:860px){
+  .menu-botao{display:block}
+  .topo nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--lado) 24px;background:var(--marfim);border-bottom:1px solid var(--areia)}
+  .topo nav.aberto{display:flex}
+  .topo nav .botao{margin-top:12px}
+}
+@media(max-width:640px){
+  .abertura .caixa,.sobre .caixa,.local .caixa,.especialidades,#lista-servicos{grid-template-columns:minmax(0,1fr)}
+  .abertura .caixa{gap:0;min-height:0}
+  .abertura-texto{padding-block:40px 8px}
+  .abertura p{margin-top:16px;font-size:16px}
+  .abertura .acoes{margin-top:24px}
+  .abertura .retrato{justify-self:center}
+  .marca-dagua{top:26%;right:-40%;width:150vw}
+  .acoes .botao{flex:1 1 auto;padding:0 20px}
+  .filtro{width:100%}.filtro button{flex:1;padding:0 8px}
+  .pedra{height:300px;object-position:50% 25%}
+  .especialidades-texto{padding-inline:var(--lado)}
+  .sobre .caixa{gap:0}.sobre .caixa>div{padding-bottom:0}.sobre .retrato{order:2;margin-top:24px}
+  .sobre dl div{grid-template-columns:84px minmax(0,1fr)}
+  .local dl div{grid-template-columns:96px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}

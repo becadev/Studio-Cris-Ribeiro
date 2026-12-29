@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cris Ribeiro Estética Avançada</title>
+<meta name="claude:search" content="Protótipo de landing page do studio Cris Ribeiro Estética Avançada. Apresenta os serviços com filtro de rosto e corpo, as especialidades, quem é a Cris, o local de atendimento e um botão para agendar. Visual em areia, marfim e cacau, com retratos e o monograma CR. Também: site, página de apresentação, vitrine de serviços.">
+<meta name="description" content="Estética avançada para rosto e corpo, com resultados sutis e duradouros.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/monograma-taupe.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="caixa">
+    <a class="marca" href="#inicio"><img src="img/assinatura-cacau.png" alt="Cris Ribeiro Estética Avançada" width="753" height="191"></a>
+    <button id="abrir-menu" class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#local">Local</a>
+      <a class="botao pequeno" data-agendar href="https://wa.me/5584988764230" target="_blank" rel="noopener">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" id="inicio">
+    <img class="marca-dagua" src="img/monograma-taupe.png" alt="">
+    <div class="caixa">
+      <div class="abertura-texto">
+        <h1>Realço sua beleza com naturalidade</h1>
+        <p>Estética avançada para rosto e corpo, com resultados sutis e duradouros.</p>
+        <div class="acoes">
+          <a class="botao" data-agendar href="https://wa.me/5584988764230" target="_blank" rel="noopener">Agendar horário</a>
+          <a class="botao contorno" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <img class="retrato" src="img/cris-retrato.webp" width="880" height="890" alt="Cris Ribeiro sorrindo, de camisa clara">
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <div class="caixa">
+      <div class="cabeca">
+        <div>
+          <h2>Serviços</h2>
+          <p>A indicação de cada procedimento é definida em avaliação.</p>
+        </div>
+        <div class="filtro" role="group" aria-label="Filtrar serviços por área">
+          <button id="filtro-todos" type="button" data-area="todos" aria-pressed="true">Todos</button>
+          <button id="filtro-rosto" type="button" data-area="rosto" aria-pressed="false">Rosto</button>
+          <button id="filtro-corpo" type="button" data-area="corpo" aria-pressed="false">Corpo</button>
+        </div>
+      </div>
+      <ul id="lista-servicos" aria-live="polite"></ul>
+    </div>
+  </section>
+
+  <section class="especialidades" id="especialidades">
+    <img class="pedra" src="img/pedra.jpg" width="640" height="888" alt="Escultura de pedra clara sob luz natural">
+    <div class="especialidades-texto">
+      <h2>Especialidades</h2>
+      <article>
+        <h3>Bioestimulador de colágeno</h3>
+        <p>Para quem quer cuidar da firmeza da pele sem mudar os traços. O resultado aparece aos poucos, conforme o corpo responde.</p>
+      </article>
+      <article>
+        <h3>Preenchimento labial</h3>
+        <p>Para quem busca contorno, hidratação ou volume com discrição. O formato natural da boca é o ponto de partida.</p>
+      </article>
+      <article>
+        <h3>Drenagem</h3>
+        <p>Para quem sente o corpo inchado ou as pernas pesadas. Uma sessão de toque leve, no ritmo de cada pessoa.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="caixa">
+      <img class="retrato" src="img/cris-sobre.webp" width="860" height="850" alt="Cris Ribeiro de blazer claro, com a mão apoiada no queixo">
+      <div>
+        <h2>Prazer, Cris Ribeiro</h2>
+        <p class="destaque">No studio, cada atendimento parte do que já é seu. A técnica entra para realçar, não para transformar.</p>
+        <p class="formacao">Cris é graduada em Estética e Cosmética e graduanda em Biomedicina.</p>
+        <dl>
+          <div><dt>Antes</dt><dd>Você responde a uma ficha de saúde, e a Cris lê tudo antes de atender.</dd></div>
+          <div><dt>Durante</dt><dd>Cada etapa é explicada, com espaço para perguntas.</dd></div>
+          <div><dt>Depois</dt><dd>A evolução é acompanhada, e suas fotos só são divulgadas se você autorizar.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="local" id="local">
+    <div class="caixa">
+      <div>
+        <h2>Local de atendimento</h2>
+        <dl id="dados-local"></dl>
+        <div class="acoes">
+          <a class="botao" data-agendar href="https://wa.me/5584988764230" target="_blank" rel="noopener">Agendar horário</a>
+          <a class="botao contorno" id="abrir-mapa" target="_blank" rel="noopener" hidden>Abrir no mapa</a>
+        </div>
+      </div>
+      <figure>
+        <svg viewBox="0 0 640 460" role="img" aria-label="Ilustração de uma sala de atendimento com maca, janela e luminária">
+          <defs>
+            <linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#F8F7F5"/><stop offset="1" stop-color="#ECDED2"/></linearGradient>
+            <linearGradient id="parede" x2="1" y2="1"><stop stop-color="#DFDCD5"/><stop offset="1" stop-color="#CFC6BC"/></linearGradient>
+            <clipPath id="chao"><path d="M0 350h640v110H0z"/></clipPath>
+          </defs>
+          <path fill="url(#parede)" d="M0 0h640v350H0z"/>
+          <path fill="#B4A69B" d="M0 350h640v110H0z"/>
+          <path fill="#F8F7F5" opacity=".45" d="M250 60 470 110v190L250 330z"/>
+          <path fill="#B4A69B" opacity=".55" d="M330 330c10-90 50-150 120-190-20 40-50 60-66 84 26-14 50-16 70-10-30 8-62 18-82 44 24-8 44-6 58 2-34 4-66 16-80 70z"/>
+          <path fill="#F8F7F5" d="M62 350V150a74 74 0 0 1 148 0v200z"/>
+          <path fill="url(#ceu)" d="M76 338V152a60 60 0 0 1 120 0v186z"/>
+          <path fill="none" stroke="#F8F7F5" stroke-width="7" d="M136 92v246M76 210h120"/>
+          <path clip-path="url(#chao)" fill="#755E4B" opacity=".35" d="M250 418c60-14 300-14 340 0 10 14-350 16-340 0z"/>
+          <path fill="none" stroke="#4A2A22" stroke-width="7" stroke-linecap="round" d="m300 330-18 86M536 330l18 86M291 378h254"/>
+          <path fill="#755E4B" d="M262 312h314v22H262z"/>
+          <path fill="#F8F7F5" d="M262 286q0-16 16-16h282q16 0 16 16v28H262z"/>
+          <path fill="#ECDED2" d="M368 262h192q16 0 16 16v64q-104 14-208 0z"/>
+          <path fill="#DFDCD5" d="M368 262h22v83l-22-3z"/>
+          <path fill="#fff" d="M272 262q0-22 24-22h42q22 0 22 20 0 12-16 12h-58q-14 0-14-10z"/>
+          <path fill="none" stroke="#4A2A22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M604 418V170l-90-70"/>
+          <path fill="#4A2A22" d="M580 418h48v8h-48zM474 124c0-28 24-44 50-34l16 8-46 50c-12-2-20-12-20-24z"/>
+          <path fill="#F8F7F5" opacity=".28" d="m480 134 40-26-60 154H330z"/>
+        </svg>
+        <figcaption>Ilustração provisória. Aqui entra a foto do studio.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="caixa">
+    <img src="img/assinatura-marfim.png" alt="Cris Ribeiro Estética Avançada" width="753" height="191">
+    <p><a href="https://www.instagram.com/crisribeiro.estetica/">Instagram @crisribeiro.estetica</a></p>
+    <p>Protótipo para aprovação</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
